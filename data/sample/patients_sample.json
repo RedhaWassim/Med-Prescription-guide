@@ -1,0 +1,108 @@
+[
+    {
+        "patient_id": "PAT-00001",
+        "demographics": {
+            "age": 65,
+            "sex": "M",
+            "weight_kg": 78,
+            "is_pregnant": false,
+            "is_breastfeeding": false
+        },
+        "diagnosis": {
+            "code": "I10",
+            "label": "Hypertension artérielle essentielle"
+        },
+        "lab_results": {
+            "dfg_ml_min": 55,
+            "creatinine_mg_dl": 1.4,
+            "asat_ui_l": 32,
+            "alat_ui_l": 28
+        },
+        "allergies": [
+            "Pénicilline"
+        ],
+        "current_medications": [
+            {
+                "name": "Metformine 1000mg",
+                "dci": "Metformine"
+            },
+            {
+                "name": "Atorvastatine 20mg",
+                "dci": "Atorvastatine"
+            }
+        ],
+        "conditions": [
+            "Insuffisance rénale chronique"
+        ],
+        "created_at": "2024-01-15T10:30:00"
+    },
+    {
+        "patient_id": "PAT-00002",
+        "demographics": {
+            "age": 32,
+            "sex": "F",
+            "weight_kg": 62,
+            "is_pregnant": true,
+            "is_breastfeeding": false
+        },
+        "diagnosis": {
+            "code": "G43",
+            "label": "Migraine"
+        },
+        "lab_results": {
+            "dfg_ml_min": 105,
+            "creatinine_mg_dl": 0.7,
+            "asat_ui_l": 18,
+            "alat_ui_l": 15
+        },
+        "allergies": [],
+        "current_medications": [],
+        "conditions": [
+            "Grossesse"
+        ],
+        "created_at": "2024-01-15T11:00:00"
+    },
+    {
+        "patient_id": "PAT-00003",
+        "demographics": {
+            "age": 78,
+            "sex": "F",
+            "weight_kg": 55,
+            "is_pregnant": false,
+            "is_breastfeeding": false
+        },
+        "diagnosis": {
+            "code": "M54",
+            "label": "Dorsalgie"
+        },
+        "lab_results": {
+            "dfg_ml_min": 42,
+            "creatinine_mg_dl": 1.8,
+            "asat_ui_l": 45,
+            "alat_ui_l": 52
+        },
+        "allergies": [
+            "AINS",
+            "Codéine"
+        ],
+        "current_medications": [
+            {
+                "name": "Ramipril 5mg",
+                "dci": "Ramipril"
+            },
+            {
+                "name": "Furosémide 40mg",
+                "dci": "Furosémide"
+            },
+            {
+                "name": "Oméprazole 20mg",
+                "dci": "Oméprazole"
+            }
+        ],
+        "conditions": [
+            "Personne âgée > 75 ans",
+            "Insuffisance rénale chronique"
+        ],
+        "created_at": "2024-01-15T14:00:00"
+    }
+]

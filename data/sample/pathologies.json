@@ -1,0 +1,77 @@
+[
+    {
+        "code": "I10",
+        "label": "Hypertension artérielle essentielle",
+        "category": "Cardiovasculaire"
+    },
+    {
+        "code": "E11",
+        "label": "Diabète de type 2",
+        "category": "Endocrinologie"
+    },
+    {
+        "code": "J45",
+        "label": "Asthme",
+        "category": "Pneumologie"
+    },
+    {
+        "code": "M54",
+        "label": "Dorsalgie",
+        "category": "Rhumatologie"
+    },
+    {
+        "code": "F32",
+        "label": "Épisode dépressif",
+        "category": "Psychiatrie"
+    },
+    {
+        "code": "K21",
+        "label": "Reflux gastro-œsophagien",
+        "category": "Gastro-entérologie"
+    },
+    {
+        "code": "J06",
+        "label": "Infection aiguë des voies respiratoires supérieures",
+        "category": "Infectiologie"
+    },
+    {
+        "code": "N39",
+        "label": "Infection urinaire",
+        "category": "Urologie"
+    },
+    {
+        "code": "L20",
+        "label": "Dermatite atopique",
+        "category": "Dermatologie"
+    },
+    {
+        "code": "G43",
+        "label": "Migraine",
+        "category": "Neurologie"
+    },
+    {
+        "code": "M79",
+        "label": "Douleur articulaire",
+        "category": "Rhumatologie"
+    },
+    {
+        "code": "R05",
+        "label": "Toux",
+        "category": "Pneumologie"
+    },
+    {
+        "code": "I25",
+        "label": "Cardiopathie ischémique chronique",
+        "category": "Cardiovasculaire"
+    },
+    {
+        "code": "E78",
+        "label": "Hyperlipidémie",
+        "category": "Endocrinologie"
+    },
+    {
+        "code": "F41",
+        "label": "Troubles anxieux",
+        "category": "Psychiatrie"
+    }
+]
